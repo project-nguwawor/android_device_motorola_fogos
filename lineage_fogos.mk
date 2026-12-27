@@ -26,3 +26,13 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="fogos_g-user 15 V1UGS35H.75-14-3-12 c914e9-480680 release-keys MV-186" \
     BuildFingerprint=motorola/fogos_g/fogos:15/V1UGS35H.75-14-3-12/c914e9-480680:user/release-keys \
     DeviceProduct=fogos_g
+
+TARGET_BOOT_ANIMATION_RES := 720
+TARGET_INCLUDE_PHOTOS := false
+TARGET_INCLUDE_ACCORD := false
+TARGET_BUILD_APERTURE_CAMERA := false
+
+# SurfaceFlinger Refresh Rates
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
+
