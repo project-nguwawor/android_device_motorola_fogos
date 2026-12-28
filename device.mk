@@ -27,6 +27,7 @@ PRODUCT_PACKAGES += \
     ProductFrameworksResDevice \
     SystemUIResDevice \
     SettingsResDevice \
+    UpdaterResDevice \
     WifiResDevice \
     WifiResDeviceXT2363-8 \
     WifiResDeviceXT2363-9

@@ -27,11 +27,19 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=motorola/fogos_g/fogos:15/V1UGS35H.75-14-3-12/c914e9-480680:user/release-keys \
     DeviceProduct=fogos_g
 
+LUNARIS_BUILD_TYPE := UNOFFICIAL
+TARGET_USE_FILES := false
+TARGET_USE_MAPS := false
+TARGET_USE_GPHOTOS := false
+TARGET_SUPPORTED_REFRESH_RATES := 60,90,120
 TARGET_BOOT_ANIMATION_RES := 720
-TARGET_INCLUDE_PHOTOS := false
-TARGET_INCLUDE_ACCORD := false
-TARGET_BUILD_APERTURE_CAMERA := false
+TARGET_DISABLE_MATLOG := true
+TARGET_SUPPORTS_BLUR := true
+TARGET_OPTIMIZED_DEXOPT := true
 TARGET_PROVIDE_DAX := true
+WITH_PIXEL_LAUNCHER := false
+WITH_BCR := true
+WITH_GMS := true
 
 # SurfaceFlinger Refresh Rates
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
