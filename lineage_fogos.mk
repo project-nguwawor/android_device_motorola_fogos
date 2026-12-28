@@ -31,6 +31,7 @@ TARGET_BOOT_ANIMATION_RES := 720
 TARGET_INCLUDE_PHOTOS := false
 TARGET_INCLUDE_ACCORD := false
 TARGET_BUILD_APERTURE_CAMERA := false
+TARGET_PROVIDE_DAX := true
 
 # SurfaceFlinger Refresh Rates
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
