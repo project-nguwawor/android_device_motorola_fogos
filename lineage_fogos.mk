@@ -32,6 +32,7 @@ TARGET_INCLUDE_PHOTOS := false
 TARGET_INCLUDE_ACCORD := false
 TARGET_BUILD_APERTURE_CAMERA := false
 TARGET_PROVIDE_DAX := true
+DEVICE_WITH_EROFS := true
 
 # SurfaceFlinger Refresh Rates
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
