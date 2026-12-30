@@ -9,9 +9,9 @@
         Optional placeholders replaced at runtime:
           {device} - Device name
     -->
-    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/Panjol-star/lunaris-OTA/refs/heads/16.2/builds/fogos.json</string>
-    <string name="updater_server_url_vanilla" translatable="false">https://raw.githubusercontent.com/Panjol-star/lunaris-OTA/refs/heads/16.2/builds/vanilla/fogos.json</string>
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/project-nguwawor/OTA/refs/heads/main/lunaris/builds/fogos.json</string>
+    <string name="updater_server_url_vanilla" translatable="false">https://raw.githubusercontent.com/project-nguwawor/OTA/refs/heads/main/lunaris/builds/vanilla/fogos.json</string>
 
-    <string name="menu_changelog_url" translatable="false">https://raw.githubusercontent.com/Panjol-star/lunaris-OTA/refs/heads/16.2/changelogs/fogos.txt</string>
+    <string name="menu_changelog_url" translatable="false">https://raw.githubusercontent.com/project-nguwawor/OTA/refs/heads/main/lunaris/changelogs/fogos.json</string>
 
 </resources>
