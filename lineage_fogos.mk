@@ -27,12 +27,13 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=motorola/fogos_g/fogos:15/V1UGS35H.75-14-3-12/c914e9-480680:user/release-keys \
     DeviceProduct=fogos_g
 
+DEVICE_WITH_EROFS := true
+DEVICE_WITH_DOLBY := true
 TARGET_BOOT_ANIMATION_RES := 720
 TARGET_INCLUDE_PHOTOS := false
 TARGET_INCLUDE_ACCORD := false
 TARGET_BUILD_APERTURE_CAMERA := false
 TARGET_PROVIDE_DAX := true
-DEVICE_WITH_EROFS := true
 
 # SurfaceFlinger Refresh Rates
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
