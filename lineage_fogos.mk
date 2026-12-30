@@ -27,6 +27,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=motorola/fogos_g/fogos:15/V1UGS35H.75-14-3-12/c914e9-480680:user/release-keys \
     DeviceProduct=fogos_g
 
+DEVICE_WITH_DOLBY := true
 LUNARIS_BUILD_TYPE := UNOFFICIAL
 TARGET_USE_FILES := false
 TARGET_USE_MAPS := false
